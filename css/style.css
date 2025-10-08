@@ -1,0 +1,9 @@
+.btnqyote{
+    margin-left: 50%;
+    transform: translateX(-50%);
+    background-color: blue;
+}
+
+.btnqyote:hover{
+    background-color: green;
+}
